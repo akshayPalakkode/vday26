@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💕</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="hearts-background">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <!-- Page 1: Hi Paru -->
+    <div class="container page" id="page-0">
+        <h1 class="title">Hi Paru 💖</h1>
+        <div class="image-container">
+            <img src="1.jpg" alt="Our memories">
+        </div>
+        <button class="next-btn" onclick="goToPage(1)">Next</button>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="container page hidden" id="page-1">
+        <h1 class="title">Its our 6th year and 5th valentines day 💕</h1>
+        <div class="image-container">
+            <img src="2.JPG" alt="Our memories">
+        </div>
+        <button class="next-btn" onclick="goToPage(2)">Next</button>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="container page hidden" id="page-2">
+        <h1 class="title">Can you believe that !! 😍</h1>
+        <div class="image-container">
+            <img src="can u believe.jpg" alt="Can you believe that">
+        </div>
+        <button class="next-btn" onclick="goToPage(3)">Next</button>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="container page hidden" id="page-3">
+        <h1 class="title">I guess the years just flew by, every moment with you was never a dull one 💫</h1>
+        <div class="image-container">
+            <img src="4.jpg" alt="Time flies">
+        </div>
+        <button class="next-btn" onclick="goToPage(4)">Next</button>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="container page hidden" id="page-4">
+        <h1 class="title">Every adventure with you is a core memory 🥰</h1>
+        <div class="image-container">
+            <img src="5.jpg" alt="Core memory">
+        </div>
+        <button class="next-btn" onclick="goToPage(5)">Next</button>
+    </div>
+
+    <!-- Slide 6 -->
+    <div class="container page hidden" id="page-5">
+        <h1 class="title">I know its redundant to ask, but..... 👀</h1>
+        <div class="image-container">
+            <img src="6.jpg" alt="But...">
+        </div>
+        <button class="next-btn" onclick="goToPage('question')">Next</button>
+    </div>
+
+    <!-- Will You Be My Valentine? -->
+    <div class="container page hidden" id="page-question">
+        <h1 class="title">Will You Be My Valentine? 🌹</h1>
+        <div class="image-container">
+            <img src="will.jpg" alt="Us" style="object-fit: contain; background-color: #fdf0f3;">
+        </div>
+        <div class="button-container">
+            <button class="yes-btn" onclick="handleYes()">Yes! 💕</button>
+            <button class="no-btn" id="no-btn" onclick="handleNo()">No</button>
+        </div>
+    </div>
+
+    <!-- Are You Sure? -->
+    <div class="container page hidden" id="page-sure">
+        <h1 class="title">Are You Sure About That? 🤔</h1>
+        <div class="image-container">
+            <img src="are u sure.jpg" alt="Are you sure?">
+        </div>
+        <div class="button-container">
+            <button class="yes-btn" onclick="handleSureYes()">Yes</button>
+            <button class="no-btn" onclick="handleSureNo()">No</button>
+        </div>
+    </div>
+
+    <!-- Stuck With Me Forever -->
+    <div class="container page hidden" id="page-stuck">
+        <h1 class="title">Sorry, You Are Stuck With Me Forever! Will You Be My Valentine? 💕</h1>
+        <div class="image-container">
+            <img src="stuck.JPG" alt="Forever together">
+        </div>
+        <div class="button-container">
+            <button class="yes-btn" onclick="handleFinalYes()">Yes</button>
+            <button class="yes-btn" onclick="handleFinalYes()">Also Yes</button>
+        </div>
+    </div>
+
+    <!-- Final Celebration -->
+    <div class="container page hidden" id="page-final">
+        <h1 class="title celebration">I knew you'd say yes! 🎉💖</h1>
+        <div class="image-container">
+            <img src="happy val.jpg" alt="Forever together">
+        </div>
+        <p class="message">I love you so much! Happy Valentine's Day! 💕</p>
+        <div class="hearts-celebration">
+            <span class="heart-icon">❤️</span>
+            <span class="heart-icon">💕</span>
+            <span class="heart-icon">💖</span>
+            <span class="heart-icon">💗</span>
+            <span class="heart-icon">💝</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
